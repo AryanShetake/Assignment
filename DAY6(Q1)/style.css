@@ -1,0 +1,38 @@
+body {
+    background-color: #e8f0fe;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10v0h;
+}
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+#count {
+    font-size: 60px;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 10px;
+}
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+#inc {
+    background-color: green;
+}
+
+#dec {
+    background-color: red;
+}
+
+#reset {
+    background-color: gray;
+}
